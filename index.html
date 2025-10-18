@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple HTML E‑Commerce (HTML only)</title>
+</head>
+<body>
+  <header>
+    <h1>Storefront — HTML Only Demo</h1>
+    <nav>
+      <a href="#home">Home</a> |
+      <a href="#products">Products</a> |
+      <a href="#about">About</a> |
+      <a href="#contact">Contact / Order</a>
+    </nav>
+    <hr />
+  </header>
+
+  <main>
+    <section id="home">
+      <h2>Welcome</h2>
+      <p>This is a static, HTML-only demo of an e-commerce layout. No CSS, no JavaScript — just pure HTML markup that you can open in any browser.</p>
+    </section>
+
+    <section id="products">
+      <h2>Products</h2>
+
+      <!-- Product grid using a simple table for layout (HTML-only) -->
+      <table border="1" cellpadding="8" cellspacing="0">
+        <tr>
+          <th>Product</th>
+          <th>Category</th>
+          <th>Price</th>
+          <th>Details</th>
+        </tr>
+
+        <tr>
+          <td>Classic Canvas Sneaker</td>
+          <td>Shoes</td>
+          <td>PKR 3,999</td>
+          <td><a href="#p1">View</a></td>
+        </tr>
+
+        <tr>
+          <td>Everyday Backpack 20L</td>
+          <td>Bags</td>
+          <td>PKR 5,499</td>
+          <td><a href="#p2">View</a></td>
+        </tr>
+
+        <tr>
+          <td>Minimal Watch</td>
+          <td>Accessories</td>
+          <td>PKR 8,999</td>
+          <td><a href="#p3">View</a></td>
+        </tr>
+
+        <tr>
+          <td>Cozy Hoodie</td>
+          <td>Clothing</td>
+          <td>PKR 2,999</td>
+          <td><a href="#p4">View</a></td>
+        </tr>
+
+        <tr>
+          <td>Wireless Earbuds</td>
+          <td>Electronics</td>
+          <td>PKR 6,499</td>
+          <td><a href="#p5">View</a></td>
+        </tr>
+      </table>
+
+      <p>Click a product "View" link to jump to its details below.</p>
+    </section>
+
+    <hr />
+
+    <section id="p1">
+      <h3>Classic Canvas Sneaker</h3>
+      <p><strong>Category:</strong> Shoes</p>
+      <p><strong>Price:</strong> PKR 3,999</p>
+      <p>Lightweight canvas sneaker — neutral styling for everyday wear.</p>
+      <p><a href="#contact">Order this product</a> | <a href="#products">Back to products</a></p>
+    </section>
+
+    <section id="p2">
+      <h3>Everyday Backpack 20L</h3>
+      <p><strong>Category:</strong> Bags</p>
+      <p><strong>Price:</strong> PKR 5,499</p>
+      <p>20-litre backpack with padded straps and laptop sleeve.</p>
+      <p><a href="#contact">Order this product</a> | <a href="#products">Back to products</a></p>
+    </section>
+
+    <section id="p3">
+      <h3>Minimal Watch</h3>
+      <p><strong>Category:</strong> Accessories</p>
+      <p><strong>Price:</strong> PKR 8,999</p>
+      <p>Classic minimal analog watch with leather strap.</p>
+      <p><a href="#contact">Order this product</a> | <a href="#products">Back to products</a></p>
+    </section>
+
+    <section id="p4">
+      <h3>Cozy Hoodie</h3>
+      <p><strong>Category:</strong> Clothing</p>
+      <p><strong>Price:</strong> PKR 2,999</p>
+      <p>Soft cotton-blend hoodie available in multiple sizes.</p>
+      <p><a href="#contact">Order this product</a> | <a href="#products">Back to products</a></p>
+    </section>
+
+    <section id="p5">
+      <h3>Wireless Earbuds</h3>
+      <p><strong>Category:</strong> Electronics</p>
+      <p><strong>Price:</strong> PKR 6,499</p>
+      <p>Compact true wireless earbuds with charging case.</p>
+      <p><a href="#contact">Order this product</a> | <a href="#products">Back to products</a></p>
+    </section>
+
+    <hr />
+
+    <section id="about">
+      <h2>About</h2>
+      <p>Small demo store built using only HTML. Use this as a static catalog or export the content into a templating system later.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact / Order</h2>
+      <p>To place an order, fill the simple form below. This form is static HTML — it won't send data without a server. Paste this HTML into your backend or replace the <code>action</code> with a server endpoint to process orders.</p>
+
+      <form action="#" method="post">
+        <p>
+          <label for="name">Full name:<br />
+            <input type="text" id="name" name="name" required />
+          </label>
+        </p>
+
+        <p>
+          <label for="email">Email:<br />
+            <input type="email" id="email" name="email" required />
+          </label>
+        </p>
+
+        <p>
+          <label for="product">Product (enter product name or ID):<br />
+            <input type="text" id="product" name="product" required />
+          </label>
+        </p>
+
+        <p>
+          <label for="qty">Quantity:<br />
+            <input type="number" id="qty" name="quantity" min="1" value="1" required />
+          </label>
+        </p>
+
+        <p>
+          <label for="notes">Notes / Address:<br />
+            <textarea id="notes" name="notes" rows="4"></textarea>
+          </label>
+        </p>
+
+        <p>
+          <button type="submit">Submit Order</button>
+          <button type="reset">Reset</button>
+        </p>
+      </form>
+
+      <p>If you want this form to actually send email or save orders, I can show how to connect it to a simple backend (PHP, Netlify Forms, or Google Forms) — or keep it strictly HTML.</p>
+    </section>
+  </main>
+
+  <footer>
+    <hr />
+    <p>© Storefront — HTML only demo.</p>
+  </footer>
+</body>
+</html>
